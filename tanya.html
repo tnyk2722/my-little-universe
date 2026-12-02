@@ -1,0 +1,501 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Little Universe 🎀</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #79516f;
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #ffe5f1,
+        #eee7ff,
+        #fff5fa
+    );
+}
+
+/* NAVIGATION */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    padding: 18px;
+    text-align: center;
+    background: rgba(255,255,255,0.92);
+    box-shadow: 0 3px 15px #edc9df;
+}
+
+nav a {
+    text-decoration: none;
+    color: #b45c91;
+    margin: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(
+        140deg, #fff, #ffd9ec, #e9ddff
+    );
+}
+
+.hero img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 25px;
+    border: 8px solid white;
+    box-shadow: 0 8px 30px #dca5cf;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 6vw, 65px);
+    color: #c25b99;
+    margin-top: 25px;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 75px 9%;
+    text-align: center;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 37px;
+    color: #bd6ba3;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: rgba(255,255,255,0.85);
+    max-width: 850px;
+    padding: 35px;
+    margin: 20px auto;
+    border-radius: 25px;
+    box-shadow: 0 5px 22px #e9c9e7;
+    line-height: 2;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.interest {
+    display: inline-block;
+    padding: 13px 20px;
+    margin: 9px;
+    background: linear-gradient(120deg,#ffe0ef,#eee2ff);
+    border-radius: 25px;
+    color: #965b91;
+    font-size: 14px;
+}
+
+/* FAVOURITE COLOUR */
+
+.white-box {
+    background: white;
+    border: 2px solid #f1d9ed;
+    border-radius: 20px;
+    padding: 25px;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.white-circle {
+    height: 65px;
+    width: 65px;
+    background: white;
+    border: 2px solid #eaddea;
+    border-radius: 50%;
+    margin: auto;
+}
+
+/* BARBIE GALLERY */
+
+.gallery {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.gallery img {
+    width: 230px;
+    height: 290px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 7px solid white;
+    box-shadow: 0 5px 18px #d9b4d7;
+    transition: 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05) rotate(-2deg);
+}
+
+/* MAGIC BUTTON */
+
+.magic-area {
+    background: linear-gradient(135deg,#ffe0f0,#eee2ff);
+    padding: 65px 20px;
+    border-radius: 30px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.magic-button {
+    padding: 17px 35px;
+    border: none;
+    border-radius: 40px;
+    background: linear-gradient(120deg,#e98abc,#ad91df);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 5px 20px #d9a6d4;
+    transition: 0.3s;
+}
+
+.magic-button:hover {
+    transform: scale(1.08);
+}
+
+#surprise {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    color: #a65391;
+    margin-top: 28px;
+    min-height: 65px;
+    padding: 10px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #f8dcef;
+    text-align: center;
+    padding: 35px;
+    color: #985d91;
+}
+
+@media(max-width:600px) {
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+
+    .gallery img {
+        width: 85%;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About Me</a>
+    <a href="#interests">My Interests</a>
+    <a href="#bts">BTS</a>
+    <a href="#barbie">Barbie World</a>
+    <a href="#magic">Magic ✨</a>
+</nav>
+
+<!-- HOME -->
+
+<div class="hero" id="home">
+
+    <img
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/BARB65%20%288080739384%29.jpg"
+    alt="Barbie doll">
+
+    <h1>Welcome to My Little Universe 🎀</h1>
+
+    <p>
+    A little world of dreams, flowers, music,
+    beautiful thoughts and endless possibilities.
+    </p>
+
+    <p>♡ Made of curiosity, creativity and a little magic ♡</p>
+
+</div>
+
+<!-- ABOUT ME -->
+
+<section id="about">
+
+    <h2>♡ A Little About Me ♡</h2>
+
+    <div class="card">
+
+        <p>
+        Hello! Welcome to my personal universe.
+
+        I am a curious soul who enjoys learning,
+        exploring new ideas and understanding
+        the beautiful complexities of life.
+
+        I love English literature, spirituality,
+        Yoga, Vedic astrology, music and creativity.
+
+        I enjoy meaningful conversations, peaceful
+        moments, beautiful surroundings and discovering
+        something new every day.
+
+        I believe life should be a mixture of learning,
+        growing, dreaming and having fun.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- INTERESTS -->
+
+<section id="interests">
+
+    <h2>🌷 Things That Make Me Happy</h2>
+
+    <div class="card">
+
+        <h3>My Little World of Interests</h3>
+
+        <br>
+
+        <span class="interest">🌱 Planting & Gardening</span>
+        <span class="interest">📚 English Literature</span>
+        <span class="interest">🧘 Yoga</span>
+        <span class="interest">🔮 Vedic Astrology</span>
+        <span class="interest">🌙 Spirituality</span>
+        <span class="interest">🎨 Creativity</span>
+        <span class="interest">🎵 Music</span>
+        <span class="interest">🌸 Exploring Nature</span>
+        <span class="interest">✨ Learning New Things</span>
+
+    </div>
+
+    <div class="card">
+
+        <h3>🌿 My Love for Plants</h3>
+
+        <p>
+        There is something magical about planting a
+        little seed and watching it grow.
+
+        I love greenery, flowers, caring for plants
+        and creating peaceful little spaces.
+        </p>
+
+        <p>My dream: A beautiful garden full of flowers! 🌷</p>
+
+    </div>
+
+    <div class="card">
+
+        <h3>🤍 My Favourite Colour</h3>
+
+        <div class="white-box">
+            <div class="white-circle"></div>
+            <h3>WHITE</h3>
+            <p>Simple, peaceful, timeless and beautiful.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- BTS -->
+
+<section id="bts">
+
+    <h2>💜 A Little BTS Love</h2>
+
+    <div class="card">
+
+        <h3>BTS & Their Music</h3>
+
+        <p>
+        Music is another beautiful part of my world.
+
+        I enjoy BTS, their music, performances,
+        creativity and the emotions behind their songs.
+
+        Their music reminds me of self-love,
+        confidence, dreams and believing in yourself.
+
+        </p>
+
+        <br>
+
+        <p>
+        💜 Borahae! 💜
+        </p>
+
+        <p>
+        "Love yourself. Speak yourself."
+        </p>
+
+        <br>
+
+        <a href="https://www.youtube.com/@BTS"
+        target="_blank"
+        style="color:#a47acb;font-weight:bold;">
+        Explore BTS on YouTube 💜
+        </a>
+
+    </div>
+
+</section>
+
+<!-- BARBIE GALLERY -->
+
+<section id="barbie">
+
+    <h2>🎀 My Barbie World 🎀</h2>
+
+    <p>A world of fashion, imagination and dreams.</p>
+
+    <br>
+
+    <div class="gallery">
+
+        <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Barbie%20adventures%20in%20the%20tundra.jpg"
+        alt="Barbie doll">
+
+        <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Talk%20With%20Me%21%20Barbie%20doll.JPG"
+        alt="Barbie doll">
+
+        <img
+        src="https://commons.wikimedia.org/wiki/Special:FilePath/Barbie%20car.jpg"
+        alt="Barbie world">
+
+    </div>
+
+</section>
+
+<!-- MAGIC -->
+
+<section id="magic">
+
+    <h2>🪄 A Little Magic for You</h2>
+
+    <div class="magic-area">
+
+        <h3>Feeling Lucky?</h3>
+
+        <p>
+        Click the magical button and receive
+        a little surprise from my universe.
+        </p>
+
+        <br>
+
+        <button class="magic-button" onclick="magicTime()">
+            ✨ Make Some Magic ✨
+        </button>
+
+        <div id="surprise">
+            Your little surprise is waiting... 🎀
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+    <h2>Made with ♡ and a Little Magic</h2>
+
+    <p>Keep growing. Keep dreaming. Keep shining.</p>
+
+    <p>© 2026 My Little Universe 🎀</p>
+
+</footer>
+
+<script>
+
+const surprises = [
+    "🌷 You deserve a garden full of happiness!",
+    "🎀 Somewhere, Barbie is cheering for you!",
+    "💜 Borahae! Never stop believing in yourself!",
+    "✨ Your future self is proud of you!",
+    "🤍 You are allowed to grow at your own pace.",
+    "🌸 May your days be filled with flowers and sunshine!",
+    "🦋 Beautiful things take time. Just like you!",
+    "💌 A little reminder: You are someone's favourite person.",
+    "🌙 Keep dreaming. Your universe is still expanding!",
+    "🪄 Today is a perfect day to do something lovely!",
+    "🌱 Keep growing, even when nobody is watching.",
+    "💗 Main character energy looks good on you!"
+];
+
+let previous = -1;
+
+function magicTime() {
+
+    let random;
+
+    do {
+        random = Math.floor(Math.random() * surprises.length);
+    } while (random === previous);
+
+    previous = random;
+
+    const message = document.getElementById("surprise");
+
+    message.style.opacity = 0;
+
+    setTimeout(() => {
+        message.innerHTML = surprises[random];
+        message.style.opacity = 1;
+    }, 250);
+
+}
+
+</script>
+
+</body>
+</html>
